@@ -1,0 +1,12 @@
+Package: SaudiArabiaAIStatistics
+Type: Package
+Title: Saudi Arabia AI Statistics 2026
+Version: 1.0.0
+Author: Khaled Al-Turki
+Maintainer: Khaled Al-Turki <info@saudiwe.com>
+Description: Open dataset of 19 official indicators on AI adoption, investment and governance in Saudi Arabia, compiled from SDAIA, GASTAT and Ministry of Commerce sources. Includes accessor functions and the full indicator table for teaching and research.
+License: CC BY 4.0
+URL: https://saudiwe.com/data/, https://doi.org/10.5281/zenodo.25190857, https://doi.org/10.7910/DVN/2K9SYL
+BugReports: https://github.com/saudiwe/SaudiArabiaAIStatistics/issues
+Encoding: UTF-8
+RoxygenNote: 7.3.2
